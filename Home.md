@@ -1,5 +1,3 @@
-Welcome to the CodetoCodons wiki!
-
 # Application Structure & Page Routing
 
 This page explains the overall structure of the **Code to Codons** application and how the different interactive tools are organized and connected using `main.py`.
